@@ -1,0 +1,4 @@
+# 비밀값 파일은 GitHub에 올리지 않음
+.streamlit/secrets.toml
+# 파이썬 실행 중 생기는 임시 파일
+__pycache__/
